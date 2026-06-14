@@ -12,7 +12,8 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
         const search = document.getElementById('searchInput');
         if (tab === 'modle') { search.placeholder = 'Tìm tướng hoặc skin...'; filterHeroes(); }
         else if (tab === 'modpack') { search.placeholder = 'Tìm pack...'; filterPacks(); }
-        else { search.placeholder = 'Tìm tướng...'; filterIn1(); }
+        else if (tab === 'in1') { search.placeholder = 'Tìm tướng...'; filterIn1(); }
+        else { search.placeholder = 'Tìm mod...'; filterCamxa(); }
     });
 });
 
@@ -253,6 +254,92 @@ const heroesIn1 = [
     { name: 'Lorion', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/dab2c45af3206cd0ac30b450357aa8ce5fc5264d71f451.jpg', url: '#', desc: 'Full skin Lorion: Không Gian, Thời Gian. Mod đẹp nhất.' },
 ];
 
+// ============ CAM XA & FPS DATA ============
+const camxaMods = [
+    {
+        name: 'Cam Xa 1.5 Lần',
+        desc: 'Camera zoom out gấp 1.5 lần so với mặc định. Giúp xem rõ toàn bộ giao tranh, teamfight. Phù hợp cho tướng như Valhein, Violet, Tel\'Annas.',
+        url: '#',
+        features: ['Thu nhỏ giao diện nhưng vẫn rõ nét', 'Không bị lỗi hình ảnh', 'Tương thích mọi phiên bản', 'Nhẹ, không lag']
+    },
+    {
+        name: 'Cam Xa 2 Lần',
+        desc: 'Camera zoom out 2x, quan sát cả bản đồ tốt hơn. Thích hợp cho người chơi tank và hỗ trợ, cần nhìn rõ vị trí đồng đội.',
+        url: '#',
+        features: ['Quan sát từ xa, bắt gank dễ dàng', 'Chơi hỗ trợ / tank hiệu quả', 'Phù hợp máy cấu hình thấp', 'Dễ cài đặt']
+    },
+    {
+        name: 'Cam Xa 3 Lần (Zoom Max)',
+        desc: 'Camera zoom xa tối đa 3 lần. Tầm nhìn siêu rộng, phát hiện đối phương từ rất sớm. Lưu ý: giao diện skill có thể thu nhỏ.',
+        url: '#',
+        features: ['Tầm nhìn cực rộng', 'Phát hiện sớm các tình huống nguy hiểm', 'Cần thời gian làm quen', 'Có thể chỉnh lại độ nhạy camera']
+    },
+    {
+        name: 'FPS 60 Không Giới Hạn',
+        desc: 'Mở khóa mượt mà 60FPS trên mọi thiết bị, kể cả máy cấu hình thấp. Không còn giật lag trong giao tranh.',
+        url: '#',
+        features: ['Mở khóa FPS 60 mượt mà', 'Giảm thiểu tụt FPS khi giao tranh', 'Game nhẹ hơn, nóng máy ít hơn', 'Hỗ trợ máy cấu hình yếu']
+    },
+    {
+        name: 'FPS 90 (60FPS+)',
+        desc: 'Đẩy FPS lên 90 cho thiết bị mạnh, giúp thao tác nhanh nhạy hơn. Enemy movement prediction cũng được cải thiện.',
+        url: '#',
+        features: ['FPS 90 siêu mượt', 'Giảm độ trễ phản hồi', 'Chơi game cảm giác như 120Hz', 'Dành cho máy cấu hình cao']
+    },
+    {
+        name: 'Cam Xa + FPS 60 (All in One)',
+        desc: 'Kết hợp cam xa 2x và FPS 60 không giới hạn. Trải nghiệm toàn diện vừa quan sát rộng vừa chơi mượt mà. Được nhiều người dùng nhất.',
+        url: '#',
+        features: ['Cam xa 2 lần + FPS 60', 'All in One - chỉ cần cài 1 file', 'Tương thích mọi phiên bản game', 'Cộng đồng khuyên dùng']
+    },
+    {
+        name: 'Cam Xa + FPS 90 (Cao Cấp)',
+        desc: 'Gói cao cấp cam xa 2.5x + FPS 90. Trải nghiệm đỉnh cao cho máy mạnh. Cảnh báo: nên dùng máy có RAM 6GB trở lên.',
+        url: '#',
+        features: ['Cam xa 2.5x', 'FPS 90 siêu mượt', 'Full tính năng premium', 'Yêu cầu cấu hình cao']
+    },
+    {
+        name: 'Anti Ban Cam Xa & FPS',
+        desc: 'Phiên bản an toàn, tránh bị Garena phát hiện. Dành cho người lo ngại về vấn đề ban tài khoản. Giảm hiệu quả zoom nhưng vẫn tốt hơn mặc định.',
+        url: '#',
+        features: ['An toàn, giảm nguy cơ ban', 'Cam xa nhẹ 1.3x', 'FPS 60 ổn định', 'Được test kỹ trước khi phát hành']
+    },
+    {
+        name: 'Ultra Pack: Cam Xa + FPS + No Fog',
+        desc: 'Gói cực mạnh kết hợp cam xa 2x, FPS 90 và bỏ sương mù. Cảnh báo: Có thể bị Garena phát hiện! Chỉ dùng acc phụ.',
+        url: '#',
+        features: ['Cam xa 2x', 'FPS 90', 'No Fog (bỏ sương mù)', 'Chỉ dùng acc phụ - rủi ro cao']
+    },
+];
+
+// ============ CAM XA & FPS RENDER ============
+function renderCamxa(filtered) {
+    const grid = document.getElementById('grid-camxa');
+    grid.innerHTML = filtered.map((mod, idx) => `
+        <div class="camxa-card">
+            <div class="camxa-header">
+                <div class="camxa-icon">&#9881;</div>
+                <h3>${mod.name}</h3>
+            </div>
+            <div class="camxa-desc">${mod.desc}</div>
+            <div class="camxa-features">
+                ${mod.features.map(f => `<span class="camxa-tag">${f}</span>`).join('')}
+            </div>
+            <div class="camxa-actions">
+                <a href="${mod.url}" class="camxa-download" target="_blank">&#8595; Tải Xuống</a>
+            </div>
+        </div>
+    `).join('');
+    document.getElementById('count-camxa').textContent = filtered.length > 0 ? `${filtered.length} mod được tìm thấy` : '';
+}
+
+function filterCamxa() {
+    const q = document.getElementById('searchInput').value.toLowerCase().trim();
+    let f = camxaMods;
+    if (q) f = f.filter(m => m.name.toLowerCase().includes(q) || m.desc.toLowerCase().includes(q) || m.features.some(f => f.toLowerCase().includes(q)));
+    renderCamxa(f);
+}
+
 // ============ COMMON HELPERS ============
 const qualityLabels = { common: 'Thường', rare: 'Hiếm', epic: 'Siêu Phẩm', legendary: 'Huyền Thoại' };
 const roleClassMap = { 'Xạ Thủ': 'XạThủ', 'Pháp Sư': 'PhápSư', 'Đấu Sĩ': 'ĐấuSĩ', 'Sát Thủ': 'SátThủ', 'Đỡ Đòn': 'ĐỡĐòn', 'Hỗ Trợ': 'HỗTrợ' };
@@ -412,12 +499,67 @@ function openIn1Modal(idx) {
 document.getElementById('searchInput').addEventListener('input', () => {
     if (currentTab === 'modle') filterHeroes();
     else if (currentTab === 'modpack') filterPacks();
-    else filterIn1();
+    else if (currentTab === 'in1') filterIn1();
+    else filterCamxa();
 });
+
+// ============ GUIDE MODAL ============
+function openGuide() {
+    document.getElementById('guideContent').innerHTML = `
+        <div class="modal-header">
+            <h2 style="font-size:22px">&#9654; Hướng dẫn cài mod skin</h2>
+        </div>
+        <div class="guide-video-wrap">
+            <iframe src="https://www.youtube.com/embed/ZFKySEQz65w" allowfullscreen></iframe>
+        </div>
+        <div class="guide-links">
+            <div class="guide-link-item">
+                <span class="label">Resources</span>
+                <span class="link-val" id="linkResources">https://tinyurl.com/Resources-KianaMod</span>
+                <button class="copy-btn" onclick="copyLink('linkResources')">Sao chép</button>
+            </div>
+            <div class="guide-link-item">
+                <span class="label">MT Manager</span>
+                <span class="link-val" id="linkMT">https://mt-manager.net/download/</span>
+                <button class="copy-btn" onclick="copyLink('linkMT')">Sao chép</button>
+            </div>
+        </div>
+        <div class="guide-note">
+            <strong>&#9432; Lưu ý:</strong> Xem video hướng dẫn ở trên để biết cách cài mod chi tiết.
+            Sau khi tải file mod về, dùng <strong>MT Manager</strong> để giải nén và thay thế file trong thư mục game.
+        </div>
+    `;
+    document.getElementById('guideOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeGuide() {
+    document.getElementById('guideOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+function copyLink(id) {
+    const text = document.getElementById(id).textContent;
+    navigator.clipboard.writeText(text).then(() => {
+        const btn = document.querySelector(`#${id}`).nextElementSibling;
+        const orig = btn.textContent;
+        btn.textContent = '&#10003; Đã copy';
+        btn.style.borderColor = '#28a745';
+        btn.style.color = '#28a745';
+        setTimeout(() => {
+            btn.textContent = orig;
+            btn.style.borderColor = '';
+            btn.style.color = '';
+        }, 2000);
+    });
+}
 
 // ============ MODAL ============
 document.getElementById('modalOverlay').addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeModal();
+});
+document.getElementById('guideOverlay').addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeGuide();
 });
 
 function closeModal() {
@@ -426,7 +568,7 @@ function closeModal() {
 }
 
 document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
+    if (e.key === 'Escape') { closeModal(); closeGuide(); }
 });
 
 // ============ INIT ============

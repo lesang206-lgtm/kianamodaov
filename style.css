@@ -77,6 +77,115 @@ header::before {
     margin-top: 4px;
 }
 
+/* Guide button */
+.guide-btn {
+    padding: 10px 28px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff4444, #cc0000);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.guide-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 4px 20px rgba(255, 68, 68, 0.4);
+}
+
+.guide-video-wrap {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+}
+
+.guide-video-wrap iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.guide-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.guide-link-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: #1a2635;
+    border-radius: 10px;
+    border: 1px solid #1e2d3d;
+    gap: 12px;
+}
+
+.guide-link-item .label {
+    color: #b0c0d0;
+    font-size: 14px;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.guide-link-item .link-val {
+    color: #e6b800;
+    font-size: 13px;
+    word-break: break-all;
+    text-align: right;
+}
+
+.guide-link-item .copy-btn {
+    padding: 6px 16px;
+    border: 1px solid #e6b800;
+    border-radius: 50px;
+    background: transparent;
+    color: #e6b800;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+    flex-shrink: 0;
+}
+
+.guide-link-item .copy-btn:hover {
+    background: #e6b800;
+    color: #0a0e17;
+}
+
+.guide-note {
+    margin-top: 16px;
+    padding: 14px 18px;
+    background: rgba(230, 184, 0, 0.08);
+    border: 1px solid rgba(230, 184, 0, 0.2);
+    border-radius: 10px;
+    color: #ccb;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.guide-note strong {
+    color: #e6b800;
+}
+
+@media (max-width: 600px) {
+    .guide-link-item { flex-direction: column; align-items: stretch; text-align: center; }
+    .guide-link-item .link-val { text-align: center; }
+    .guide-link-item .copy-btn { align-self: center; }
+}
+
 /* Search */
 .search-container {
     position: relative;
@@ -560,6 +669,106 @@ header::before {
 
 .download-btn:active { transform: scale(0.97); }
 
+/* Cam Xa & FPS Grid */
+.camxa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+    padding-bottom: 60px;
+}
+
+.camxa-card {
+    background: linear-gradient(145deg, #141e2a, #1a2635);
+    border-radius: 14px;
+    padding: 24px;
+    border: 1px solid #1e2d3d;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.camxa-card:hover {
+    border-color: #6f42c1;
+    box-shadow: 0 10px 30px rgba(111, 66, 193, 0.1);
+    transform: translateY(-4px);
+}
+
+.camxa-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.camxa-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6f42c1, #4a248a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.camxa-header h3 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.camxa-desc {
+    color: #8899aa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.camxa-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.camxa-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(111, 66, 193, 0.12);
+    border: 1px solid rgba(111, 66, 193, 0.25);
+    border-radius: 50px;
+    font-size: 12px;
+    color: #c4a0ff;
+}
+
+.camxa-actions {
+    margin-top: auto;
+}
+
+.camxa-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #6f42c1, #4a248a);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    font-family: inherit;
+}
+
+.camxa-download:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(111, 66, 193, 0.3);
+}
+
 /* Scrollbar */
 .modal::-webkit-scrollbar {
     width: 6px;
@@ -596,6 +805,7 @@ footer p {
     .logo h1 { font-size: 28px; }
     .hero-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
     .pack-grid { grid-template-columns: 1fr; }
+    .camxa-grid { grid-template-columns: 1fr; }
     .hero-card { padding: 14px; }
     .hero-avatar { width: 60px; height: 60px; font-size: 24px; }
     .modal { padding: 20px; margin: 10px; }

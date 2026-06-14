@@ -22,6 +22,9 @@
             <input type="text" id="searchInput" placeholder="Tìm kiếm...">
             <span class="search-icon">&#128269;</span>
         </div>
+        <div style="text-align:center;margin-top:16px;position:relative;z-index:1">
+            <button class="guide-btn" onclick="openGuide()">&#9654; Hướng dẫn cài mod</button>
+        </div>
     </div>
 </header>
 
@@ -30,6 +33,7 @@
         <button class="tab-btn active" data-tab="modle">Mod Lẻ</button>
         <button class="tab-btn" data-tab="modpack">Mod Pack</button>
         <button class="tab-btn" data-tab="in1">Mod Skin In1</button>
+        <button class="tab-btn" data-tab="camxa">Cam Xa &amp; FPS</button>
     </div>
 
     <div id="tab-modle" class="tab-content active">
@@ -64,6 +68,11 @@
         <div class="section-count" id="count-in1"></div>
         <div class="hero-grid" id="grid-in1"></div>
     </div>
+
+    <div id="tab-camxa" class="tab-content">
+        <div class="section-count" id="count-camxa"></div>
+        <div class="camxa-grid" id="grid-camxa"></div>
+    </div>
 </main>
 
 <div class="modal-overlay" id="modalOverlay">
@@ -73,9 +82,16 @@
     </div>
 </div>
 
+<div class="modal-overlay" id="guideOverlay">
+    <div class="modal" id="guideModal">
+        <button class="modal-close" onclick="closeGuide()">&times;</button>
+        <div id="guideContent"></div>
+    </div>
+</div>
+
 <footer>
     <div class="container">
-        <p>&copy; 2026 Mod Skin Liên Quân | Tổng hợp link tải mod skin liên quân</p>
+        <p>&copy; 2026 Kiana Mod AOV | Tổng hợp link tải mod skin liên quân</p>
         <p class="disclaimer">Trang web không liên kết với Garena hay Tencent. Mod skin chỉ dùng cho mục đích cá nhân.</p>
     </div>
 </footer>

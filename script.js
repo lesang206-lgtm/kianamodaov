@@ -257,58 +257,28 @@ const heroesIn1 = [
 // ============ CAM XA & FPS DATA ============
 const camxaMods = [
     {
-        name: 'Cam Xa 1.5 Lần',
-        desc: 'Camera zoom out gấp 1.5 lần so với mặc định. Giúp xem rõ toàn bộ giao tranh, teamfight. Phù hợp cho tướng như Valhein, Violet, Tel\'Annas.',
-        url: '#',
-        features: ['Thu nhỏ giao diện nhưng vẫn rõ nét', 'Không bị lỗi hình ảnh', 'Tương thích mọi phiên bản', 'Nhẹ, không lag']
+        name: 'Cam Xa 5%-30% ',
+        desc: 'Anh em in tâm nhé, đây là mod nên ko bị ban đâu.',
+        url: 'https://link4m.net/eX1vagrQ',
+        features: ['Quang sát map dễ hơn', 'Đây là Mod nên an toàn 100%', 'Không bị sập camera', 'Nhẹ, không lag']
     },
     {
-        name: 'Cam Xa 2 Lần',
-        desc: 'Camera zoom out 2x, quan sát cả bản đồ tốt hơn. Thích hợp cho người chơi tank và hỗ trợ, cần nhìn rõ vị trí đồng đội.',
+        name: 'Cam Xa Mod Đè Lên File Mod Khác Được',
+        desc: 'Chỉ Có Thể Mod Đè Lên File Mod Kênh Mình Thôi Nha (Kiana Mod AOV).',
         url: '#',
-        features: ['Quan sát từ xa, bắt gank dễ dàng', 'Chơi hỗ trợ / tank hiệu quả', 'Phù hợp máy cấu hình thấp', 'Dễ cài đặt']
+        features: ['Quang sát map dễ hơn', 'Đây là Mod nên an toàn 100%', 'Không bị sập camera', 'Nhẹ, không lag']
     },
     {
-        name: 'Cam Xa 3 Lần (Zoom Max)',
-        desc: 'Camera zoom xa tối đa 3 lần. Tầm nhìn siêu rộng, phát hiện đối phương từ rất sớm. Lưu ý: giao diện skill có thể thu nhỏ.',
-        url: '#',
-        features: ['Tầm nhìn cực rộng', 'Phát hiện sớm các tình huống nguy hiểm', 'Cần thời gian làm quen', 'Có thể chỉnh lại độ nhạy camera']
+        name: 'Cam Xa Tùy chỉnh',
+        desc: 'Anh em in tâm nhé, đây là mod nên ko bị ban đâu.',
+        url: 'https://link4m.net/581Bbc',
+        features: ['Có thể tùy chỉnh độ xa ngay trong game bằng các ấn nút biến về', 'Đây là Mod nên an toàn 100%', 'Có thể bị sập camera đối vs các tướng có cam', 'Nhẹ, không lag']
     },
     {
-        name: 'FPS 60 Không Giới Hạn',
-        desc: 'Mở khóa mượt mà 60FPS trên mọi thiết bị, kể cả máy cấu hình thấp. Không còn giật lag trong giao tranh.',
+        name: 'MỞ KHÓA FPS 60-90-120-144',
+        desc: 'Có thể mod đè lên file mod.',
         url: '#',
-        features: ['Mở khóa FPS 60 mượt mà', 'Giảm thiểu tụt FPS khi giao tranh', 'Game nhẹ hơn, nóng máy ít hơn', 'Hỗ trợ máy cấu hình yếu']
-    },
-    {
-        name: 'FPS 90 (60FPS+)',
-        desc: 'Đẩy FPS lên 90 cho thiết bị mạnh, giúp thao tác nhanh nhạy hơn. Enemy movement prediction cũng được cải thiện.',
-        url: '#',
-        features: ['FPS 90 siêu mượt', 'Giảm độ trễ phản hồi', 'Chơi game cảm giác như 120Hz', 'Dành cho máy cấu hình cao']
-    },
-    {
-        name: 'Cam Xa + FPS 60 (All in One)',
-        desc: 'Kết hợp cam xa 2x và FPS 60 không giới hạn. Trải nghiệm toàn diện vừa quan sát rộng vừa chơi mượt mà. Được nhiều người dùng nhất.',
-        url: '#',
-        features: ['Cam xa 2 lần + FPS 60', 'All in One - chỉ cần cài 1 file', 'Tương thích mọi phiên bản game', 'Cộng đồng khuyên dùng']
-    },
-    {
-        name: 'Cam Xa + FPS 90 (Cao Cấp)',
-        desc: 'Gói cao cấp cam xa 2.5x + FPS 90. Trải nghiệm đỉnh cao cho máy mạnh. Cảnh báo: nên dùng máy có RAM 6GB trở lên.',
-        url: '#',
-        features: ['Cam xa 2.5x', 'FPS 90 siêu mượt', 'Full tính năng premium', 'Yêu cầu cấu hình cao']
-    },
-    {
-        name: 'Anti Ban Cam Xa & FPS',
-        desc: 'Phiên bản an toàn, tránh bị Garena phát hiện. Dành cho người lo ngại về vấn đề ban tài khoản. Giảm hiệu quả zoom nhưng vẫn tốt hơn mặc định.',
-        url: '#',
-        features: ['An toàn, giảm nguy cơ ban', 'Cam xa nhẹ 1.3x', 'FPS 60 ổn định', 'Được test kỹ trước khi phát hành']
-    },
-    {
-        name: 'Ultra Pack: Cam Xa + FPS + No Fog',
-        desc: 'Gói cực mạnh kết hợp cam xa 2x, FPS 90 và bỏ sương mù. Cảnh báo: Có thể bị Garena phát hiện! Chỉ dùng acc phụ.',
-        url: '#',
-        features: ['Cam xa 2x', 'FPS 90', 'No Fog (bỏ sương mù)', 'Chỉ dùng acc phụ - rủi ro cao']
+        features: ['Mở khóa FPS 60-90-120-144', 'Đây là Mod nên an toàn 100%', 'tốn pin', 'Nhẹ, mượt mà']
     },
 ];
 

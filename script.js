@@ -510,7 +510,7 @@ function openGuide() {
             <h2 style="font-size:22px">&#9654; Hướng dẫn cài mod skin</h2>
         </div>
         <div class="guide-video-wrap">
-            <iframe src="https://www.youtube.com/embed/ZFKySEQz65w" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/B8z_nrCqJL0" allowfullscreen></iframe>
         </div>
         <div class="guide-links">
             <div class="guide-link-item">

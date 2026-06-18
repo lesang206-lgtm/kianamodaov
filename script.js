@@ -359,5 +359,108 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { closeModal(); closeGuide(); }
 });
 
+// ============ REVIEWS ============
+const REVIEWS_KEY = 'lienquan_reviews';
+
+function getReviews() {
+    try { return JSON.parse(localStorage.getItem(REVIEWS_KEY)) || []; } catch { return []; }
+}
+
+function saveReviews(reviews) {
+    localStorage.setItem(REVIEWS_KEY, JSON.stringify(reviews));
+}
+
+let reviewRating = 0;
+
+function renderReviews() {
+    const list = document.getElementById('reviewList');
+    const stats = document.getElementById('reviewStats');
+    const reviews = getReviews();
+    stats.textContent = reviews.length > 0
+        ? `${reviews.length} đánh giá &middot; ${(reviews.reduce((s, r) => s + r.rating, 0) / reviews.length).toFixed(1)} &#9733; trung bình`
+        : 'Chưa có đánh giá nào';
+    if (reviews.length === 0) {
+        list.innerHTML = '<div class="review-empty">Chưa có bình luận. Hãy là người đầu tiên đánh giá!</div>';
+        return;
+    }
+    list.innerHTML = reviews.toReversed().map((r, i) => `
+        <div class="review-item">
+            <div class="review-item-header">
+                <span class="review-item-name">${escHtml(r.name) || 'Ẩn danh'}</span>
+                <button class="review-delete" onclick="deleteReview(${i})" title="Xoá">&#10005;</button>
+            </div>
+            <div class="review-item-stars">${'&#9733;'.repeat(r.rating)}${'&#9734;'.repeat(5 - r.rating)}</div>
+            <div class="review-item-date">${r.date}</div>
+            ${r.text ? `<div class="review-item-text">${escHtml(r.text)}</div>` : ''}
+        </div>
+    `).join('');
+}
+
+function escHtml(s) {
+    const d = document.createElement('div');
+    d.textContent = s;
+    return d.innerHTML;
+}
+
+function submitReview() {
+    const name = document.getElementById('reviewName').value.trim();
+    const text = document.getElementById('reviewText').value.trim();
+    if (!reviewRating) { showToast('Vui lòng chọn số sao!'); return; }
+    if (!name) { showToast('Vui lòng nhập tên!'); return; }
+    const reviews = getReviews();
+    reviews.push({ name: name || 'Ẩn danh', rating: reviewRating, text, date: new Date().toLocaleDateString('vi-VN') });
+    saveReviews(reviews);
+    document.getElementById('reviewName').value = '';
+    document.getElementById('reviewText').value = '';
+    reviewRating = 0;
+    document.querySelectorAll('#starRating .star').forEach(s => s.classList.remove('active'));
+    renderReviews();
+    showToast('&#10003; Đã gửi đánh giá!');
+}
+
+function deleteReview(idx) {
+    const reviews = getReviews();
+    const realIdx = reviews.length - 1 - idx;
+    reviews.splice(realIdx, 1);
+    saveReviews(reviews);
+    renderReviews();
+    showToast('Đã xoá bình luận');
+}
+
+function showToast(msg) {
+    const t = document.createElement('div');
+    t.className = 'review-toast';
+    t.innerHTML = msg;
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 2200);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('#starRating .star').forEach(s => {
+        s.addEventListener('click', () => {
+            reviewRating = parseInt(s.dataset.value);
+            document.querySelectorAll('#starRating .star').forEach(st => {
+                st.classList.toggle('active', parseInt(st.dataset.value) <= reviewRating);
+            });
+        });
+    });
+    renderReviews();
+});
+
+// ============ MUSIC ============
+function toggleMusic() {
+    const audio = document.getElementById('bgMusic');
+    const btn = document.getElementById('musicBtn');
+    if (audio.paused) {
+        audio.play();
+        btn.classList.add('playing');
+        btn.textContent = '&#9834;';
+    } else {
+        audio.pause();
+        btn.classList.remove('playing');
+        btn.textContent = '&#9835;';
+    }
+}
+
 // ============ INIT ============
 renderHeroes(heroes);

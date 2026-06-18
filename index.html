@@ -89,12 +89,35 @@
     </div>
 </div>
 
+<section class="reviews container">
+    <h2 class="reviews-title">&#9733; Đánh giá &amp; Bình luận</h2>
+    <div class="reviews-stats" id="reviewStats">0 đánh giá</div>
+    <div class="review-form" id="reviewForm">
+        <div class="review-form-row">
+            <input type="text" id="reviewName" placeholder="Tên của bạn" maxlength="30">
+            <div class="star-rating" id="starRating">
+                <span class="star" data-value="1">&#9733;</span>
+                <span class="star" data-value="2">&#9733;</span>
+                <span class="star" data-value="3">&#9733;</span>
+                <span class="star" data-value="4">&#9733;</span>
+                <span class="star" data-value="5">&#9733;</span>
+            </div>
+        </div>
+        <textarea id="reviewText" placeholder="Viết bình luận của bạn..." rows="3" maxlength="500"></textarea>
+        <button class="review-submit" onclick="submitReview()">&#128221; Gửi đánh giá</button>
+    </div>
+    <div class="review-list" id="reviewList"></div>
+</section>
+
 <footer>
     <div class="container">
         <p>&copy; 2026 Kiana Mod AOV | Tổng hợp link tải mod skin liên quân</p>
         <p class="disclaimer">Trang web không liên kết với Garena hay Tencent. Mod skin chỉ dùng cho mục đích cá nhân.</p>
     </div>
 </footer>
+
+<audio id="bgMusic" src="nhac.mp3" loop preload="metadata"></audio>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">&#9835;</button>
 
 <script src="script.js"></script>
 </body>

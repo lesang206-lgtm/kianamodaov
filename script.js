@@ -22,9 +22,9 @@ const heroes = [
     { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', skins: [
         { name: 'Thứ Nguyên Vệ Thần', quality: 'epic', url: 'https://link4m.com/QuyrVSs' },
         { name: 'Levi', quality: 'epic', url: 'https://link4m.net/yL0Khe' },
-        { name: 'Bạch diện chiến thương', quality: 'epic', url: 'https://link4m.net/Qw8Zoi' },
-        { name: 'Quy Thương Liệp Đế', quality: 'epic', url: 'https://link4m.net/RvjuA3h9' },
-        { name: 'Killua', quality: 'epic', url: 'https://link4m.net/LKQ8Gp' },
+        // { name: 'Bạch diện chiến thương', quality: 'epic', url: 'https://link4m.net/Qw8Zoi' },
+        // { name: 'Quy Thương Liệp Đế', quality: 'epic', url: 'https://link4m.net/RvjuA3h9' },
+        // { name: 'Killua', quality: 'epic', url: 'https://link4m.net/LKQ8Gp' },
     ]},
     { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', skins: [
         { name: 'Kỷ nguyên hổ phách', quality: 'epic', url: 'https://link4m.com/SiDm4MD2' },
@@ -32,64 +32,64 @@ const heroes = [
     { name: 'Tulen', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg', skins: [
         { name: 'Gojo', quality: 'epic', url: 'https://link4m.net/QdQLyw61' },
     ]},
-    { name: 'Billow', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-2.jpg', skins: [
-        { name: 'Thiên tướng - độ ách', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
-    ]},
+    // { name: 'Billow', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-2.jpg', skins: [
+    //     { name: 'Thiên tướng - độ ách', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
+    // ]},
     { name: 'Hayate', role: 'Xạ Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/02c8e3d1db8ee8f32913b478884f33e05c8f254a7686f1.jpg', skins: [
         { name: 'Siêu đạo chích KID', quality: 'epic', url: 'https://link4m.com/fszCOtMD' },
     ]},
     { name: 'Paine', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/47861c6d53d72d0dbea2d1dba0b0e0365e8ade6f180931.jpg', skins: [
         { name: 'Megumi Fushirugo', quality: 'epic', url: 'https://link4m.com/7B1dt9kx' },
     ]},
-    { name: 'Cresht', role: 'Đỡ Đòn', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg', skins: [
-        { name: 'Eren', quality: 'epic', url: 'https://link4m.com/AYzh4xG' },
-    ]},
-    { name: 'Lauriel', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/18d4327ac2e366a736a060be082bbbef5943917dab8d81.jpg', skins: [
-        { name: 'Thứ Nguyên Vệ Thần', quality: 'epic', url: 'https://link4m.net/EJP2aFn3' },
-    ]},
-    { name: 'Yue', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg', skins: [
-        { name: 'Hỗn Độn Thần Ma', quality: 'epic', url: 'https://link4m.com/aa6Mo' },
-    ]},
-    { name: 'Sinestrea', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg', skins: [
-        { name: 'Wave', quality: 'epic', url: 'https://link4m.com/A7B0bkIu' },
-    ]},
-    { name: 'Qi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg', skins: [
-        { name: 'Milim Nava', quality: 'epic', url: 'https://link4m.com/FMRSCns' },
-    ]},
+    // { name: 'Cresht', role: 'Đỡ Đòn', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg', skins: [
+    //     { name: 'Eren', quality: 'epic', url: 'https://link4m.com/AYzh4xG' },
+    // ]},
+    // { name: 'Lauriel', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/18d4327ac2e366a736a060be082bbbef5943917dab8d81.jpg', skins: [
+    //     { name: 'Thứ Nguyên Vệ Thần', quality: 'epic', url: 'https://link4m.net/EJP2aFn3' },
+    // ]},
+    // { name: 'Yue', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg', skins: [
+    //     { name: 'Hỗn Độn Thần Ma', quality: 'epic', url: 'https://link4m.com/aa6Mo' },
+    // ]},
+    // { name: 'Sinestrea', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg', skins: [
+    //     { name: 'Wave', quality: 'epic', url: 'https://link4m.com/A7B0bkIu' },
+    // ]},
+    // { name: 'Qi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg', skins: [
+    //     { name: 'Milim Nava', quality: 'epic', url: 'https://link4m.com/FMRSCns' },
+    // ]},
 ];
 
 // ============ MOD PACK DATA ============
 const modPacks = [
-    {
-        name: 'Pack 47 Skin',
-        img: 'https://cdn.phototourl.com/free/2026-06-14-f2d072ed-9482-4d03-b26b-d32fc568df1f.jpg',
-        desc: 'Fix lag đầu game 99% Mở Khóa FPS 60/90/120/144 Load trận siêu nhanh HD hiệu ứng ngoại hình mọi cấu hình Cam Xa 5% Ko lỗi mạng .',
-        url: 'https://link4m.org/niyMGu',
-        skins: [''],
-    },
-    {
-        name: 'Pack 112 Skin Liên Quân',
-        img: 'https://cdn.phototourl.com/free/2026-06-15-3acf7968-f269-4ece-ba9d-5e45eb975083.jpg',
-        desc: 'Mỗi tướng nhiều skin ,Ko bị reset, lỗi mạng, giật lag. Có gia tốc, biến về,cam xa, điệu nhảy, Fix lag 90%,Unlock FPS 60/90/120/144, Ko lỗi mạng, Điệu nhảy, Biến về, gia tốc, 1 tướng Mod nhiều skin √.',
-        url: 'https://link4m.org/cucso',
-        skins: [''],
-    },
-    {
-        name: 'Pack 103 Skin Liên Quân',
-        img: 'https://cdn.phototourl.com/free/2026-06-15-afaa0717-d25b-4d79-a9fd-3b3bb9d9ae15.jpg',
-        desc: 'Mỗi tướng nhiều skin ,Ko bị reset, lỗi mạng, giật lag. Có gia tốc, biến về,cam xa, điệu nhảy, Fix lag 90%, Ko lỗi mạng, Điệu nhảy, Biến về, gia tốc, 1 tướng Mod nhiều skin √.',
-        url: 'https://link4m.net/c5jF0zf',
-        skins: [''],
-    },
+    // {
+    //     name: 'Pack 47 Skin',
+    //     img: 'https://cdn.phototourl.com/free/2026-06-14-f2d072ed-9482-4d03-b26b-d32fc568df1f.jpg',
+    //     desc: 'Fix lag đầu game 99% Mở Khóa FPS 60/90/120/144 Load trận siêu nhanh HD hiệu ứng ngoại hình mọi cấu hình Cam Xa 5% Ko lỗi mạng .',
+    //     url: 'https://link4m.org/niyMGu',
+    //     skins: [''],
+    // },
+    // {
+    //     name: 'Pack 112 Skin Liên Quân',
+    //     img: 'https://cdn.phototourl.com/free/2026-06-15-3acf7968-f269-4ece-ba9d-5e45eb975083.jpg',
+    //     desc: 'Mỗi tướng nhiều skin ,Ko bị reset, lỗi mạng, giật lag. Có gia tốc, biến về,cam xa, điệu nhảy, Fix lag 90%,Unlock FPS 60/90/120/144, Ko lỗi mạng, Điệu nhảy, Biến về, gia tốc, 1 tướng Mod nhiều skin √.',
+    //     url: 'https://link4m.org/cucso',
+    //     skins: [''],
+    // },
+    // {
+    //     name: 'Pack 103 Skin Liên Quân',
+    //     img: 'https://cdn.phototourl.com/free/2026-06-15-afaa0717-d25b-4d79-a9fd-3b3bb9d9ae15.jpg',
+    //     desc: 'Mỗi tướng nhiều skin ,Ko bị reset, lỗi mạng, giật lag. Có gia tốc, biến về,cam xa, điệu nhảy, Fix lag 90%, Ko lỗi mạng, Điệu nhảy, Biến về, gia tốc, 1 tướng Mod nhiều skin √.',
+    //     url: 'https://link4m.net/c5jF0zf',
+    //     skins: [''],
+    // },
 ];
 
 // ============ MOD SKIN IN1 DATA ============
 const heroesIn1 = [
-    { name: 'Tulen', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg', url: 'https://link4m.net/wb2Jthw', desc: 'Tulen Mđ - Robot .Nhà thám hiểm - Chí tôn. Phù thủy kiến tạo - Bạch trạch. Dạ hội - Gojo.' },
-    { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', url: 'https://link4m.net/KLze5', desc: 'Mặc định - Bạch Diện Chiến Thương .Chiến Binh Hỏa Ngục - Killua .Quân Đoàn Địa Ngục - Thứ Nguyên Vệ Thần .Byboy Công Nghệ - Quỷ Thương Liệp Đế  .Quán quân - Lôi Quang Sứ .Producer Tia chớp - Levi có thông báo hạ .' },
-    { name: 'Raz', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg', url: 'https://link4m.com/f0K6GbZn', desc: 'Mặc Định : Muay Thái, Đại Tù Trưởng : Bão Vũ Cuồng Lôi, Saitama : Gon.' },
-    { name: 'Airi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg', url: 'https://link4m.net/Ysrpq7D', desc: 'Airi MĐ - Bích hải thánh nữ. Đặc công tử điệp - bạch Kimono .Quản lý tài năng - Thứ Nguyên Vệ Thần.' },
-    { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', url: 'https://link4m.net/xeUc8PH', desc: 'Mặc Định : Seven, Vũ Kiếm Sư : Bá Vương Âm Nhạc, Hy Lạp : Kỷ Nguyên Hổ Phách.' },
+    // { name: 'Tulen', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg', url: 'https://link4m.net/wb2Jthw', desc: 'Tulen Mđ - Robot .Nhà thám hiểm - Chí tôn. Phù thủy kiến tạo - Bạch trạch. Dạ hội - Gojo.' },
+    // { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', url: 'https://link4m.net/KLze5', desc: 'Mặc định - Bạch Diện Chiến Thương .Chiến Binh Hỏa Ngục - Killua .Quân Đoàn Địa Ngục - Thứ Nguyên Vệ Thần .Byboy Công Nghệ - Quỷ Thương Liệp Đế  .Quán quân - Lôi Quang Sứ .Producer Tia chớp - Levi có thông báo hạ .' },
+    // { name: 'Raz', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg', url: 'https://link4m.com/f0K6GbZn', desc: 'Mặc Định : Muay Thái, Đại Tù Trưởng : Bão Vũ Cuồng Lôi, Saitama : Gon.' },
+    // { name: 'Airi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg', url: 'https://link4m.net/Ysrpq7D', desc: 'Airi MĐ - Bích hải thánh nữ. Đặc công tử điệp - bạch Kimono .Quản lý tài năng - Thứ Nguyên Vệ Thần.' },
+    // { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', url: 'https://link4m.net/xeUc8PH', desc: 'Mặc Định : Seven, Vũ Kiếm Sư : Bá Vương Âm Nhạc, Hy Lạp : Kỷ Nguyên Hổ Phách.' },
 ];
 
 // ============ CAM XA & FPS DATA ============
@@ -106,12 +106,12 @@ const camxaMods = [
         url: 'https://link4m.org/935D4u',
         features: ['Không bị mất biến về mod', 'Đây là Mod nên an toàn 100%', 'Không bị sập camera', 'Nhẹ, không lag']
     },
-    {
-        name: 'Cam Xa Tùy chỉnh',
-        desc: 'Anh em in tâm nhé, đây là mod nên ko bị ban đâu.',
-        url: 'https://link4m.net/581Bbc',
-        features: ['Có thể tùy chỉnh độ xa ngay trong game bằng các ấn nút biến về', 'Đây là Mod nên an toàn 100%', 'Có thể bị sập camera đối vs các tướng có cam', 'Nhẹ, không lag']
-    },
+    // {
+    //     name: 'Cam Xa Tùy chỉnh',
+    //     desc: 'Anh em in tâm nhé, đây là mod nên ko bị ban đâu.',
+    //     url: 'https://link4m.net/581Bbc',
+    //     features: ['Có thể tùy chỉnh độ xa ngay trong game bằng các ấn nút biến về', 'Đây là Mod nên an toàn 100%', 'Có thể bị sập camera đối vs các tướng có cam', 'Nhẹ, không lag']
+    // },
     {
         name: 'MỞ KHÓA FPS 60-90-120-144',
         desc: 'Có thể mod đè lên file mod.',

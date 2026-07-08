@@ -97,7 +97,7 @@ const camxaMods = [
     {
         name: 'Cam Xa 5%-30% ',
         desc: 'Anh em in tâm nhé, đây là mod nên ko bị ban đâu.',
-        url: 'https://link4m.net/eX1vagrQ',
+        url: 'https://link4m.org/g5wlD2',
         features: ['Quang sát map dễ hơn', 'Đây là Mod nên an toàn 100%', 'Không bị sập camera', 'Nhẹ, không lag']
     },
     {

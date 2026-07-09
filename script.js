@@ -41,21 +41,21 @@ const heroes = [
     { name: 'Paine', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/47861c6d53d72d0dbea2d1dba0b0e0365e8ade6f180931.jpg', skins: [
         { name: 'Megumi Fushirugo', quality: 'epic', url: 'https://link4m.com/7B1dt9kx' },
     ]},
-    // { name: 'Cresht', role: 'Đỡ Đòn', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg', skins: [
-    //     { name: 'Eren', quality: 'epic', url: 'https://link4m.com/AYzh4xG' },
-    // ]},
+    { name: 'Cresht', role: 'Đỡ Đòn', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg', skins: [
+        { name: 'Eren', quality: 'epic', url: 'https://link4m.com/AYzh4xG' },
+    ]},
     // { name: 'Lauriel', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/18d4327ac2e366a736a060be082bbbef5943917dab8d81.jpg', skins: [
     //     { name: 'Thứ Nguyên Vệ Thần', quality: 'epic', url: 'https://link4m.net/EJP2aFn3' },
     // ]},
-    // { name: 'Yue', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg', skins: [
-    //     { name: 'Hỗn Độn Thần Ma', quality: 'epic', url: 'https://link4m.com/aa6Mo' },
-    // ]},
-    // { name: 'Sinestrea', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg', skins: [
-    //     { name: 'Wave', quality: 'epic', url: 'https://link4m.com/A7B0bkIu' },
-    // ]},
-    // { name: 'Qi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg', skins: [
-    //     { name: 'Milim Nava', quality: 'epic', url: 'https://link4m.com/FMRSCns' },
-    // ]},
+    { name: 'Yue', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg', skins: [
+        { name: 'Hỗn Độn Thần Ma', quality: 'epic', url: 'https://link4m.com/aa6Mo' },
+    ]},
+    { name: 'Sinestrea', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg', skins: [
+        { name: 'Wave', quality: 'epic', url: 'https://link4m.com/A7B0bkIu' },
+    ]},
+    { name: 'Qi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg', skins: [
+        { name: 'Milim Nava', quality: 'epic', url: 'https://link4m.com/FMRSCns' },
+    ]},
 ];
 
 // ============ MOD PACK DATA ============

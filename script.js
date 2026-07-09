@@ -62,11 +62,23 @@ const heroes = [
     { name: 'Qi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg', skins: [
         { name: 'Milim Nava', quality: 'epic', url: 'https://link4m.com/FMRSCns' },
     ]},
-    // { name: 'Murad', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/7dba55e7f433ab78ac6bd2cdfeec13495983e122346461.jpg', skins: [
-    //     { name: 'Zenitsu', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
-    //     { name: 'Thiên luân kiếm thánh', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
-    //     { name: 'Tuyệt thế thần binh', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
-    // ]},
+    { name: 'Murad', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/7dba55e7f433ab78ac6bd2cdfeec13495983e122346461.jpg', skins: [
+        { name: 'Zenitsu', quality: 'epic', url: 'https://link4m.net/oz8jN' },
+        // { name: 'Thiên luân kiếm thánh', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
+        // { name: 'Tuyệt thế thần binh', quality: 'epic', url: 'https://link4m.com/pWJA5V' },
+    ]},
+    { name: 'Violet', role: 'Xạ Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/f91d8c95b3b0c11c6fe5b8ac20e48cbd5d25650254d571.jpg', skins: [
+        { name: 'Nobara', quality: 'epic', url: 'https://link4m.net/PKpF9MA' },
+        { name: 'Huyết Ma Thần', quality: 'epic', url: 'https://link4m.org/iYVVv' },
+        { name: 'Thần Long Tỷ Tỷ', quality: 'epic', url: 'https://link4m.net/k5zyZo8a' },
+    ]},
+    { name: 'Elsu', role: 'Xạ Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/449789489494c0f108a3db5db3098e585bc98d17e666b1.jpg', skins: [
+        { name: 'Sứ giả tận thế', quality: 'epic', url: 'https://link4m.org/ugXfpnR' },
+        { name: 'Trấn thiên phi hồ', quality: 'epic', url: 'https://link4m.net/zxh3AE' },
+    ]},
+    { name: 'Dolia', role: 'Hỗ Trợ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/07/15900s.jpg', skins: [
+        { name: 'Mã khởi thiên ca', quality: 'epic', url: 'https://link4m.net/o4pZVq' },
+    ]},
     
 ];
 

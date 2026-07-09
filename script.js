@@ -22,9 +22,9 @@ const heroes = [
     { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', skins: [
         { name: 'Thứ Nguyên Vệ Thần', quality: 'epic', url: 'https://link4m.com/QuyrVSs' },
         { name: 'Levi', quality: 'epic', url: 'https://link4m.net/yL0Khe' },
-        // { name: 'Bạch diện chiến thương', quality: 'epic', url: 'https://link4m.net/Qw8Zoi' },
-        // { name: 'Quy Thương Liệp Đế', quality: 'epic', url: 'https://link4m.net/RvjuA3h9' },
-        // { name: 'Killua', quality: 'epic', url: 'https://link4m.net/LKQ8Gp' },
+        { name: 'Bạch diện chiến thương', quality: 'epic', url: 'https://link4m.net/Qw8Zoi' },
+        { name: 'Quy Thương Liệp Đế', quality: 'epic', url: 'https://link4m.net/RvjuA3h9' },
+        { name: 'Killua', quality: 'epic', url: 'https://link4m.net/LKQ8Gp' },
     ]},
     { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', skins: [
         { name: 'Kỷ nguyên hổ phách', quality: 'epic', url: 'https://link4m.com/SiDm4MD2' },

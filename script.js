@@ -79,7 +79,39 @@ const heroes = [
     { name: 'Dolia', role: 'Hỗ Trợ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/07/15900s.jpg', skins: [
         { name: 'Mã khởi thiên ca', quality: 'epic', url: 'https://link4m.net/o4pZVq' },
     ]},
-    
+    { name: 'Raz', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg', skins: [
+        { name: 'Gon', quality: 'epic', url: 'https://link4m.org/2FfsQc94' },
+        { name: 'Bão vũ cuồng lôi', quality: 'epic', url: 'https://link4m.net/pEEkzA' },
+    ]},
+    { name: 'Airi', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg', skins: [
+    //     { name: 'Bích hải thánh nữ', quality: 'epic', url: 'https://link4m.net/0g1k6' },
+        { name: 'Thứ nguyên vệ thần', quality: 'epic', url: 'https://link4m.net/lmHbV' },
+    ]},
+    { name: 'Allain', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/3aa1f0f335f87801117dbfa1d69b072b5ef1f1c297fe21.jpg', skins: [
+        { name: 'Kirito v2', quality: 'epic', url: 'https://link4m.net/lBhqiRM' },
+        { name: 'Tuyết sơn song kiếm', quality: 'epic', url: 'https://link4m.net/3tkXLu' },
+        { name: 'Kirito v1', quality: 'epic', url: 'https://link4m.org/MwGyH8r' },
+    ]},
+    { name: 'Aoi', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/f1db425eba8ea88e5d4d8427c1706bcf6100183de1cc11.jpeg', skins: [
+        { name: 'Mikasha', quality: 'epic', url: 'https://link4m.net/uoDRuwI' },
+    ]},
+    { name: 'Bijan', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/856d30cb10953b9480dce5c5470bf81c658d50d87305a1.jpg', skins: [
+        { name: 'Lữ hành thời không', quality: 'epic', url: 'https://link4m.org/fDoXRVI' },
+        { name: 'Hoàng kim cơ giáp', quality: 'epic', url: 'https://link4m.org/kIK34' },
+        { name: 'kình thiên long kỵ', quality: 'epic', url: 'https://link4m.net/oFGhVNan' },
+    ]},
+    { name: 'Biron', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/10/biron-artwork-1.jpg', skins: [
+        { name: 'Yuji', quality: 'epic', url: 'https://link4m.net/2L4adX9' },
+    ]},
+    { name: 'Ryoma', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/2f3fe854b98e664415c024a1e9f0396259d9b9ddb39921.jpg', skins: [
+        { name: 'maple frost', quality: 'epic', url: 'https://link4m.net/505C2' },
+        { name: 'Sammurai huyền thoại', quality: 'epic', url: 'https://link4m.net/M8gSZWA' },
+        { name: 'Ultraman', quality: 'epic', url: 'https://link4m.net/S19fY15S' },
+    ]},
+    { name: 'Ngộ Không', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/aea009bf921dd684d19ee76c0c1441215ef5c39d1bd6b1.jpg', skins: [
+        { name: 'Tề thiên võ thánh', quality: 'epic', url: 'https://link4m.org/5Xj5IH' },
+    ]}
+
 ];
 
 // ============ MOD PACK DATA ============

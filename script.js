@@ -142,10 +142,10 @@ const modPacks = [
 // ============ MOD SKIN IN1 DATA ============
 const heroesIn1 = [
     // { name: 'Tulen', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg', url: 'https://link4m.net/wb2Jthw', desc: 'Tulen Mđ - Robot .Nhà thám hiểm - Chí tôn. Phù thủy kiến tạo - Bạch trạch. Dạ hội - Gojo.' },
-    // { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', url: 'https://link4m.net/KLze5', desc: 'Mặc định - Bạch Diện Chiến Thương .Chiến Binh Hỏa Ngục - Killua .Quân Đoàn Địa Ngục - Thứ Nguyên Vệ Thần .Byboy Công Nghệ - Quỷ Thương Liệp Đế  .Quán quân - Lôi Quang Sứ .Producer Tia chớp - Levi có thông báo hạ .' },
+    { name: 'Nakroth', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg', url: 'https://link4m.net/KLze5', desc: 'Mặc định - Bạch Diện Chiến Thương .Chiến Binh Hỏa Ngục - Killua .Quân Đoàn Địa Ngục - Thứ Nguyên Vệ Thần .Byboy Công Nghệ - Quỷ Thương Liệp Đế  .Quán quân - Lôi Quang Sứ .Producer Tia chớp - Levi có thông báo hạ .' },
     // { name: 'Raz', role: 'Pháp Sư', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg', url: 'https://link4m.com/f0K6GbZn', desc: 'Mặc Định : Muay Thái, Đại Tù Trưởng : Bão Vũ Cuồng Lôi, Saitama : Gon.' },
     // { name: 'Airi', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg', url: 'https://link4m.net/Ysrpq7D', desc: 'Airi MĐ - Bích hải thánh nữ. Đặc công tử điệp - bạch Kimono .Quản lý tài năng - Thứ Nguyên Vệ Thần.' },
-    // { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', url: 'https://link4m.net/xeUc8PH', desc: 'Mặc Định : Seven, Vũ Kiếm Sư : Bá Vương Âm Nhạc, Hy Lạp : Kỷ Nguyên Hổ Phách.' },
+    { name: 'Florentino', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg', url: 'https://link4m.net/xeUc8PH', desc: 'Mặc Định : Seven, Vũ Kiếm Sư : Bá Vương Âm Nhạc, Hy Lạp : Kỷ Nguyên Hổ Phách.' },
 ];
 
 // ============ CAM XA & FPS DATA ============

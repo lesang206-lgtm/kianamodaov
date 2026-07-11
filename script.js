@@ -110,8 +110,29 @@ const heroes = [
     ]},
     { name: 'Ngộ Không', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/aea009bf921dd684d19ee76c0c1441215ef5c39d1bd6b1.jpg', skins: [
         { name: 'Tề thiên võ thánh', quality: 'epic', url: 'https://link4m.org/5Xj5IH' },
-    ]}
-
+    ]},
+    { name: 'Bright', role: 'Xạ Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/0045a9d59dc140647f4fa67b446c732c5fc55919650441.jpg', skins: [
+        { name: 'Toshiro', quality: 'epic', url: 'https://link4m.net/PQ2WEe3B' },
+    ]},
+    { name: 'Omen', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/00a78d4f7222a428cd06b45252f88a565a73df2c56ad81.jpg', skins: [
+        { name: 'Liệt hỏa thiên cang', quality: 'epic', url: 'https://link4m.org/75Tt2' },
+    ]},
+    { name: 'Veres', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/46c5f246040b9e750779aa41ffcbeaa15c3f06d63ce241.jpg', skins: [
+        { name: 'Lưu ly long mẫu', quality: 'epic', url: 'https://link4m.org/sEOs9K' },
+        { name: 'Kimono', quality: 'epic', url: 'https://link4m.net/LYcZv4Pd' },
+    ]},
+    { name: 'Volkath', role: 'Sát Thủ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/219b09a656af5274629409109ea2802d5d9472fe58bd81.jpg', skins: [
+        { name: 'Mã ảnh thần đao', quality: 'epic', url: 'https://link4m.org/cUWC8' },
+    ]},
+    { name: 'Yan', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/f9471319a98fac8dce266dc86cd1efea658d4042ae0051.jpg', skins: [
+        { name: 'Tanjiro', quality: 'epic', url: 'https://link4m.net/LiIYYk70' },
+        { name: 'Bích hạt phiến vân', quality: 'epic', url: 'https://link4m.net/aObUZOuE' },
+    ]},
+    { name: 'Yena', role: 'Đấu Sĩ', img: 'https://lienquan.garena.vn/wp-content/uploads/2024/05/61fa157164bf9d99e65bf40b802fb5745cfe1cd72c4671.jpg', skins: [
+        { name: 'Wave', quality: 'epic', url: 'https://link4m.org/4i8COZ' },
+        { name: 'Huyền cửu thiên', quality: 'epic', url: 'https://link4m.org/Dr9PgMq' },
+        { name: 'Trấn yêu thần lọc', quality: 'epic', url: 'https://link4m.net/pqJbeH' },
+    ]},
 ];
 
 // ============ MOD PACK DATA ============
